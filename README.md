@@ -81,8 +81,10 @@
 ## 📊 GitHub 数据（实时）
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JocelynChole&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" width="440">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JocelynChole&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="440">
+  <img src="https://img.shields.io/github/repos/JocelynChole?style=flat-square&logo=github&label=public%20repos" alt="public repos">
+  <img src="https://img.shields.io/github/followers/JocelynChole?style=flat-square&label=followers" alt="followers">
+  <img src="https://img.shields.io/github/commit-activity/y/JocelynChole?style=flat-square&label=commits%2Fyear" alt="commit activity">
+  <img src="https://img.shields.io/github/languages/top/JocelynChole?style=flat-square" alt="top language">
 </p>
 
 ---
