@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="170" viewBox="0 0 560 170">
+  <rect x="1" y="1" width="558" height="168" rx="16" fill="#111827" stroke="#243247"/>
+  <rect x="0" y="18" width="5" height="134" rx="2.5" fill="#34D399"/>
+  <circle cx="44" cy="44" r="21" fill="#34D399" opacity="0.14"/>
+  <g transform="translate(0,0)"><rect x="22" y="24" width="44" height="32" rx="7" fill="none" stroke="#34D399" stroke-width="2.4"/><path d="M40 33l12 7-12 7V33z" fill="#34D399"/></g>
+  <text x="76" y="34" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="11" letter-spacing="2" fill="#34D399">CONTENT / VIDEO</text>
+  <text x="76" y="68" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="23" font-weight="700" fill="#F8FAFC">口播视频与可视化</text>
+  <text x="76" y="96" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="13" fill="#CBD5E1">Remotion / Hyperframes 模板化生产</text>
+  <text x="76" y="118" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="13" fill="#CBD5E1">封面、字幕、分镜与成稿统一工程管理</text>
+  <text x="76" y="148" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="11" fill="#94A3B8">视频工程 · 模板化 · 抽帧校验</text>
+  <text x="530" y="34" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="12" fill="#475569" text-anchor="end">06</text>
+</svg>
