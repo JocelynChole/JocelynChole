@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="170" viewBox="0 0 560 170">
+  <rect x="1" y="1" width="558" height="168" rx="16" fill="#111827" stroke="#243247"/>
+  <rect x="0" y="18" width="5" height="134" rx="2.5" fill="#F5B942"/>
+  <circle cx="44" cy="44" r="21" fill="#F5B942" opacity="0.14"/>
+  <g transform="translate(0,0)"><path d="M24 24c8-4 15-3 20 2 5-5 12-6 20-2v32c-8-4-15-3-20 2-5-5-12-6-20-2V24z" fill="none" stroke="#F5B942" stroke-width="2.4"/><path d="M44 26v32" stroke="#F5B942" stroke-width="2" opacity=".6"/></g>
+  <text x="76" y="34" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="11" letter-spacing="2" fill="#F5B942">TEACHING / DELIVERABLE</text>
+  <text x="76" y="68" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="23" font-weight="700" fill="#F8FAFC">Trae 财经智能体教学套件</text>
+  <text x="76" y="96" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="13" fill="#CBD5E1">58 页设计 PPT + 44 页部署 PPT + 逐字稿</text>
+  <text x="76" y="118" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="13" fill="#CBD5E1">面向经济学背景师生：先看成品，再装工具</text>
+  <text x="76" y="148" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="11" fill="#94A3B8">教学设计 · 标注式备注 · 分步实操</text>
+  <text x="530" y="34" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="12" fill="#475569" text-anchor="end">03</text>
+</svg>
