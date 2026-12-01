@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="170" viewBox="0 0 560 170">
+  <rect x="1" y="1" width="558" height="168" rx="16" fill="#111827" stroke="#243247"/>
+  <rect x="0" y="18" width="5" height="134" rx="2.5" fill="#F472B6"/>
+  <circle cx="44" cy="44" r="21" fill="#F472B6" opacity="0.14"/>
+  <g transform="translate(0,0)"><path d="M28 20h22l12 12v36H28V20z" fill="none" stroke="#F472B6" stroke-width="2.4"/><path d="M50 20v12h12" fill="none" stroke="#F472B6" stroke-width="2.4"/><path d="M35 44h18M35 52h18M35 60h12" stroke="#F472B6" stroke-width="2" opacity=".7"/></g>
+  <text x="76" y="34" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="11" letter-spacing="2" fill="#F472B6">RESEARCH / STATA</text>
+  <text x="76" y="68" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="23" font-weight="700" fill="#F8FAFC">实证论文复刻</text>
+  <text x="76" y="96" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="13" fill="#CBD5E1">《管理层宏观经济认知与企业违约风险》</text>
+  <text x="76" y="118" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="13" fill="#CBD5E1">附录与主回归、表 3 Panel A/B/C 与原文匹配</text>
+  <text x="76" y="148" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="11" fill="#94A3B8">Stata 19.5 · pystata · 交叉校验</text>
+  <text x="530" y="34" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" font-size="12" fill="#475569" text-anchor="end">05</text>
+</svg>
